@@ -14,4 +14,8 @@ public class Google {
 		
 		driver.get("https://www.google.co.in/");
   }
+	for(int i=1;i<=10;i++)
+		{
+			System.out.println("The Number is:"+i);
+		}
 }
