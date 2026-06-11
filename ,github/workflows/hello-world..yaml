@@ -1,0 +1,16 @@
+name: Print humbers
+
+on:
+  push:
+    branches:
+        main
+
+jobs:
+  say-hello:
+    runs-on:  ubintu:latest
+    steps:
+        name: Checkout code
+        used: actions/checkout@v3 |
+
+        name: Print Hello
+        run: echo " Hello, GiyHub actions!"
